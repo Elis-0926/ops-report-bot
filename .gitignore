@@ -1,0 +1,13 @@
+# 機密與環境
+.env
+*.env
+__pycache__/
+*.pyc
+.venv/
+
+# 產生的資料（用 generate_data.py 重新產生即可）
+data/*.csv
+data/*.db
+
+# 圖表輸出（samples/*.txt 保留作為展示範例）
+samples/charts/
